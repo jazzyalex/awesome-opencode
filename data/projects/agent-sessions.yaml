@@ -1,0 +1,4 @@
+name: Agent Sessions
+repo: https://github.com/jazzyalex/agent-sessions
+tagline: Native macOS app to browse, search, and resume OpenCode sessions
+description: Reads OpenCode's local history — both the opencode.db SQLite backend and the older JSON session storage — and gives it full-text search, readable transcripts with tool calls, image browsing, and one-click resume into Terminal, iTerm2, or Warp. Also shows live sessions. Free, MIT, local-only, no telemetry. macOS 14+.
